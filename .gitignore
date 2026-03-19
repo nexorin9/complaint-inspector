@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+coverage/
+.next/
+.nuxt/
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# VS Code
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# Cache
+.cache/
+__pycache__/
+.tscache/
+.llm-cache/
+
+# Testing
+.nyc_output/
+
+# IDE
+.idea/
+
+# Data (optional)
+data/*.json
+data/*.csv
+
+# Temp files
+tmp/
+temp/
+*.tmp
+
+# IQE round metadata (round 元数据，不应进入项目)
+score.json
+discoveries.md
+
+# Coverage
+coverage/
+
+# Test coverage
+.nyc_output/
